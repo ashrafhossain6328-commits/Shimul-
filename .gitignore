@@ -1,0 +1,7 @@
+echo "# Shimul-" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/ashrafhossain6328-commits/Shimul-.git
+git push -u origin main
